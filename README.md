@@ -1,8 +1,7 @@
 # Systematic U.S.-Equity Trading System
 
 > A sanitized engineering overview of a production-oriented daily U.S.-equity trading system
-> built in Python. The system is offline-verified and being prepared for July 2026 live
-> deployment; no real orders have been submitted.
+> built in Python. The system went live in summer 2026 after offline verification.
 
 ## Overview
 
@@ -37,10 +36,6 @@ implementation stack.
 The engine has completed **five adversarial review passes and 41 offline safety tests** covering
 duplicate submissions, partial fills, interrupted runs, stale or incomplete data, account
 isolation, leverage limits, drawdown handling, and recovery paths.
-
-Live submission remains disabled pending broker-specific integration checks and multi-day
-read-only reconciliation against the deployment account. The distinction between offline
-verification and live performance is intentional.
 
 ## Scope and confidentiality
 
